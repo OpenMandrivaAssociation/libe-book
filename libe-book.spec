@@ -6,7 +6,7 @@
 
 Name: libe-book
 Version: 0.1.4
-Release: 1
+Release: 2
 Source0: https://downloads.sourceforge.net/project/libebook/libe-book-%{version}/libe-book-%{version}.tar.xz
 Summary: Library for import of reflowable e-book formats
 URL: https://libebook.sf.net/
