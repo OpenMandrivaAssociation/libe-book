@@ -5,15 +5,14 @@
 %define devname %mklibname e-book -d
 
 Name: libe-book
-Version: 0.1.4
-Release: 2
+Version: 0.1.5
+Release: 1
 Source0: https://downloads.sourceforge.net/project/libebook/libe-book-%{version}/libe-book-%{version}.tar.xz
 Summary: Library for import of reflowable e-book formats
 URL: https://libebook.sf.net/
 License: MPL 2.0
 Group: System/Libraries
 # icu-i18n.pc does not pull icu-uc, which the charset converter needs
-Patch0: libe-book-icu-76.patch
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
